@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Precious Ugwu — Business Operations, Workflow Coordination and Process Improvement.">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Precious Ugwu | Business Operations & Workflow Improvement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17201d;--muted:#68736d;--paper:#f7f7f4;--white:#fff;--line:#e3e7e1;--green:#b8efc8;--deep:#163d30;--lav:#e9e5fb;--orange:#f6d6b8;--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.06em;font-size:1.25rem}.brand span{color:#648b74}
+    .navlinks{display:flex;gap:28px;font-size:.88rem;color:#526058}.navlinks a:hover{color:var(--deep)}
+    .menu{display:none;border:0;background:none;font-size:1.5rem}
+    .hero{padding:100px 0 92px;display:grid;grid-template-columns:1.3fr .7fr;gap:65px;align-items:center}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--deep);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .dot{width:8px;height:8px;background:#5ca477;border-radius:50%;box-shadow:0 0 0 5px #dcefe2}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.055em;line-height:1.12;margin:0}
+    h1{font-size:clamp(3.2rem,7vw,6.3rem);font-weight:800;margin:22px 0}.hero h1 em{font-style:normal;color:#668875}
+    .lead{font-size:1.13rem;color:var(--muted);max-width:620px;line-height:1.8}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:999px;font-weight:700;font-size:.9rem;transition:.2s}
+    .primary{background:var(--deep);color:#fff}.primary:hover{background:#245b46;transform:translateY(-2px)}
+    .secondary{border:1px solid #cbd4cd;background:transparent}.secondary:hover{background:#fff}
+    .hero-card{background:var(--lav);border-radius:28px;padding:30px;min-height:350px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .hero-card:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #c7c0ed;border-radius:50%;right:-75px;top:65px;box-shadow:0 0 0 28px #e1dcf6,0 0 0 58px #e6e2f8}
+    .card-kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:#625a91;z-index:1}
+    .monogram{font-family:Manrope,sans-serif;font-size:8rem;font-weight:800;letter-spacing:-.12em;line-height:1;color:#4f477e;z-index:1}
+    .card-note{max-width:220px;font-size:.92rem;color:#514b73;z-index:1}
+    section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:38px}
+    .label{font-size:.76rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:#668875;margin-bottom:13px}
+    h2{font-size:clamp(2.1rem,4vw,3.5rem)}.section-intro{max-width:450px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy{font-size:1.1rem;color:#56635c}.about-copy strong{color:var(--ink)}
+    .stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.stat b{display:block;font:800 2.25rem Manrope,sans-serif;letter-spacing:-.06em}.stat span{font-size:.85rem;color:var(--muted)}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px}.skill h3{font-size:1.12rem;letter-spacing:-.03em;margin-bottom:12px}.skill p{margin:0;color:var(--muted);font-size:.92rem}
+    .experience{display:grid;grid-template-columns:220px 1fr;gap:35px;padding:28px 0;border-top:1px solid var(--line)}.experience:first-of-type{border-top:0}
+    .date{font-size:.83rem;color:var(--muted)}.role{font:700 1.2rem Manrope,sans-serif}.company{color:#668875;font-weight:600;margin:4px 0 12px}.experience ul{padding-left:18px;margin:0;color:#59655e}.experience li{margin:6px 0}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{border-radius:22px;padding:28px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between}.project:nth-child(1){background:var(--green)}.project:nth-child(2){background:var(--orange)}.project:nth-child(3){background:#e2e9e4}.project:nth-child(4){background:#e7e2f8}
+    .project-top{display:flex;justify-content:space-between;gap:10px;color:#526158;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700}.project h3{font-size:1.65rem;max-width:420px;margin:25px 0 10px}.project p{margin:0;color:#4f5d55;max-width:490px;font-size:.94rem}.tag{display:inline-block;border:1px solid #72877966;border-radius:99px;padding:5px 10px;font-size:.75rem;margin:16px 6px 0 0}
+    .notice{font-size:.85rem;color:var(--muted);margin-top:18px}
+    .credentials{display:grid;grid-template-columns:1fr 1fr;gap:16px}.credential{padding:23px;border:1px solid var(--line);border-radius:17px;background:#fff}.credential b{display:block}.credential span{font-size:.88rem;color:var(--muted)}
+    .contact{background:var(--deep);color:#fff;border-radius:28px;padding:55px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.contact h2{font-size:clamp(2.4rem,5vw,4.2rem)}.contact p{color:#d0dfd7;max-width:500px}.contact .btn{background:var(--green);color:var(--deep)}.contact-links{display:flex;flex-direction:column;gap:14px;color:#e2eee7;font-size:.95rem}
+    footer{padding:30px 0;color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:70px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:20px 24px;flex-direction:column;border-bottom:1px solid var(--line);z-index:5}.navlinks.open{display:flex}.menu{display:block}.hero{padding:70px 0;grid-template-columns:1fr;gap:35px}.hero-card{min-height:260px}.monogram{font-size:6rem}section{padding:62px 0}.section-head{display:block}.section-intro{margin-top:18px}.about-grid,.contact{grid-template-columns:1fr;gap:28px}.skill-grid{grid-template-columns:1fr 1fr}.experience{grid-template-columns:1fr;gap:8px}.project-grid,.credentials{grid-template-columns:1fr}.contact{padding:35px 25px}footer{flex-direction:column}}
+    @media(max-width:430px){.skill-grid{grid-template-columns:1fr}.actions .btn{width:100%}h1{font-size:3.25rem}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">precious<span>.</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Open to opportunities</div>
+        <h1>Making work<br>flow <em>better.</em></h1>
+        <p class="lead">I'm Precious Ugwu — a business operations professional interested in workflow improvement, AI-enabled operations and building simpler ways for teams to get work done.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work ↗</a>
+          <a class="btn secondary" href="mailto:ugwuadaku4@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="card-kicker">Operations · Systems · Improvement</div>
+        <div class="monogram">PU.</div>
+        <div class="card-note">Curious about the intersection of people, processes and technology.</div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div><div class="label">01 / About</div><h2>People-first.<br>Process-minded.</h2></div><p class="section-intro">I enjoy understanding how work happens, spotting friction and helping teams create clearer, more reliable processes.</p></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>My experience spans <strong>fintech operations, telecommunications support and administrative coordination</strong>. I've supported digital service workflows, merchant onboarding, incident documentation, stakeholder communication and operational record-keeping.</p>
+            <p>I'm now deepening my focus on <strong>business process automation and AI-enabled operations</strong> — learning how practical tools and thoughtful process design can reduce repetitive work and improve business outcomes.</p>
+            <p>I value clear documentation, thoughtful problem-solving and the small operational improvements that make a meaningful difference.</p>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>99%</b><span>Documentation accuracy reported at 3Line</span></div>
+            <div class="stat"><b>300+</b><span>Records maintained during NAFDAC internship</span></div>
+            <div class="stat"><b>15%</b><span>Reduction in repeat issues contributed to at 3Line</span></div>
+            <div class="stat"><b>3</b><span>Industry environments: fintech, telecoms and public sector</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <div class="wrap">
+        <div class="section-head"><div><div class="label">02 / Expertise</div><h2>What I bring<br>to the table.</h2></div><p class="section-intro">A blend of operational experience, coordination skills and a growing technical toolkit.</p></div>
+        <div class="skill-grid">
+          <article class="skill"><h3>Business operations</h3><p>Operational coordination, process documentation, record management, service monitoring and day-to-day execution.</p></article>
+          <article class="skill"><h3>Workflow improvement</h3><p>Mapping processes, identifying recurring friction, documenting handoffs and recommending practical improvements.</p></article>
+          <article class="skill"><h3>AI & automation</h3><p>Developing knowledge of AI-enabled workflows, task automation and ways to reduce repetitive manual work.</p></article>
+          <article class="skill"><h3>Incident coordination</h3><p>Issue tracking, case documentation, escalation, follow-up and cross-functional communication.</p></article>
+          <article class="skill"><h3>Digital tools</h3><p>Zoho CRM, Google Workspace, Microsoft 365, Microsoft Teams, Slack and ticketing systems.</p></article>
+          <article class="skill"><h3>Technical foundation</h3><p>First-line troubleshooting, Windows 10/11, basic Active Directory and IT service support fundamentals.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div><div class="label">03 / Experience</div><h2>Where I've<br>made an impact.</h2></div><p class="section-intro">Experience supporting services, people and processes across different operating environments.</p></div>
+        <article class="experience"><div class="date">Jun 2026 — Jul 2026<br>Lagos, Nigeria</div><div><div class="role">IT Support Intern</div><div class="company">MTN Command Centre</div><ul><li>Supported monitoring of IT services and operational activities to help maintain service availability.</li><li>Logged service irregularities, user requests and incidents for investigation and escalation.</li><li>Provided first-level assistance with basic technical issues and coordinated with technical teams.</li></ul></div></article>
+        <article class="experience"><div class="date">Sep 2025 — Jun 2026<br>Lagos, Nigeria</div><div><div class="role">Customer Service & Operations Support Representative</div><div class="company">3Line Limited · Fintech</div><ul><li>Supported digital financial service operations and assisted with merchant onboarding and account activation.</li><li>Investigated transaction and account-related issues, documented cases and coordinated escalations.</li><li>Maintained 99% documentation accuracy and contributed to a 15% reduction in repeat issues.</li><li>Supported dormant merchant re-engagement through targeted communication and structured follow-ups.</li></ul></div></article>
+        <article class="experience"><div class="date">Oct 2023 — Feb 2024<br>Remote</div><div><div class="role">Customer Relations Intern</div><div class="company">Loophole Initiative</div><ul><li>Managed data entry and stakeholder updates in shared digital systems.</li><li>Supported digital enquiries, information sharing and coordination of virtual activities.</li></ul></div></article>
+        <article class="experience"><div class="date">Mar 2023 — Sep 2023<br>Lagos, Nigeria</div><div><div class="role">Programme Intern</div><div class="company">National Agency for Food and Drug Administration and Control (NAFDAC)</div><ul><li>Entered and maintained 300+ records in internal systems, supporting data accuracy and compliance.</li><li>Supported stakeholder communication, administrative coordination and preparation of review documents.</li></ul></div></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div><div class="label">04 / Selected work</div><h2>Ideas into<br>working systems.</h2></div><p class="section-intro">A growing collection of practical case studies exploring how better workflows and automation can improve operations.</p></div>
+        <div class="project-grid">
+          <article class="project"><div><div class="project-top"><span>Case study 01</span><span>Workflow design</span></div><h3>Merchant onboarding workflow redesign</h3><p>A proposed end-to-end onboarding flow covering information capture, verification checkpoints, status visibility and escalation paths.</p></div><div><span class="tag">Process mapping</span><span class="tag">Fintech operations</span><span class="tag">Documentation</span></div></article>
+          <article class="project"><div><div class="project-top"><span>Case study 02</span><span>AI operations</span></div><h3>AI-assisted enquiry triage</h3><p>A concept for classifying incoming requests, identifying urgency, drafting response suggestions and routing cases to the right team.</p></div><div><span class="tag">AI workflows</span><span class="tag">Task routing</span><span class="tag">Efficiency</span></div></article>
+          <article class="project"><div><div class="project-top"><span>Case study 03</span><span>Process improvement</span></div><h3>Recurring issue tracker</h3><p>A proposed operational tracker to group repeat incidents, monitor resolution status and highlight patterns that may need process fixes.</p></div><div><span class="tag">Incident tracking</span><span class="tag">Reporting</span><span class="tag">Root-cause thinking</span></div></article>
+          <article class="project"><div><div class="project-top"><span>Case study 04</span><span>Automation</span></div><h3>Automated weekly operations report</h3><p>A concept for turning structured task and incident data into a concise weekly report with workload, open items and follow-up actions.</p></div><div><span class="tag">Reporting</span><span class="tag">Workflow automation</span><span class="tag">Operations</span></div></article>
+        </div>
+        <p class="notice">Note: These are proposed portfolio case studies, not claims of completed client deployments. The project pages can be expanded with diagrams, sample workflows and demonstrations as they are built.</p>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="wrap">
+        <div class="section-head"><div><div class="label">05 / Learning</div><h2>Building my<br>toolkit.</h2></div><p class="section-intro">Formal education, technical training and continued learning.</p></div>
+        <div class="credentials">
+          <div class="credential"><b>B.Tech., Biotechnology</b><span>Federal University of Technology, Owerri</span></div>
+          <div class="credential"><b>Certified Technical Support Technician</b><span>Vennote Technology Academy · 2026</span></div>
+          <div class="credential"><b>Computer Literacy Training</b><span>SWINTEC</span></div>
+          <div class="credential"><b>Workshop on Laboratory Safety</b><span>NAFDAC · 2023</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="border:0;padding-bottom:35px">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="label" style="color:#b8efc8">06 / Contact</div><h2>Let's make<br>work better.</h2><p>I'm open to conversations about business operations, workflow improvement, AI-enabled operations and opportunities to contribute to growing teams.</p><a class="btn" href="mailto:ugwuadaku4@gmail.com">Start a conversation ↗</a></div>
+          <div class="contact-links"><a href="mailto:ugwuadaku4@gmail.com">✉ &nbsp; ugwuadaku4@gmail.com</a><a href="tel:+2348143581589">☎ &nbsp; +234 814 358 1589</a><a href="https://www.linkedin.com/in/precious-ugwu-991941378/" target="_blank" rel="noopener">↗ &nbsp; LinkedIn profile</a><span>Based in Lagos, Nigeria · Open to remote and hybrid opportunities</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Precious Ugwu. Built with intention.</span><a href="#home">Back to top ↑</a></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menu = document.getElementById('menu'), links = document.getElementById('navlinks');
+    menu.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  </script>
+</body>
+</html>
